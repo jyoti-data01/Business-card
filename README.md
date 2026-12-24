@@ -20,18 +20,11 @@ This is a beginner-friendly Business Card project created using HTML and CSS. Th
 
 ## Tutorial Reference
 This project was developed while following HTML and CSS tutorials to understand the fundamentals of web development.
-
 The tutorials helped me learn:
 - Basic HTML structure and elements
 - CSS selectors and properties
 - Working with margins, padding and borders
 - Creating layouts using HTML and CSS
-
-## How to Run
-1. Download or clone this repository.
-2. Open the project folder in VS Code.
-3. Open `index.html` in your browser.
-4. Use Live Server for local preview if available.
 
 ## Learning Outcomes
 - Understanding HTML elements
